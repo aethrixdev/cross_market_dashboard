@@ -1,15 +1,15 @@
 csv_name,last_update
-FX_historical.csv,2026-12-21 04:06:00.752580
+FX_historical.csv,2026-12-22 05:40:52.065021
 stocks_history.csv,2026-12-12 13:49:14.627054
-indices_historical.csv,2026-12-21 04:06:57.447402
-us_yields.csv,2026-12-21 04:08:42.258755
-oecd_yields.csv,2026-12-19 04:02:21.200170
-FX_rate_matrix.csv,2026-12-21 04:10:06.267763
-stocks_snapshot.csv,2026-12-21 04:10:58.681788
-indices_snapshot.csv,2026-12-21 04:11:00.633301
+indices_historical.csv,2026-12-22 05:41:40.870960
+us_yields.csv,2026-12-22 05:41:41.332640
+oecd_yields.csv,2026-12-22 05:41:41.557634
+FX_rate_matrix.csv,2026-12-22 05:41:41.832451
+stocks_snapshot.csv,2026-12-22 05:42:25.205209
+indices_snapshot.csv,2026-12-22 05:42:26.672177
 monetary_policy_check,2026-12-16 11:11:06.436508
-hist_metals.csv,2026-12-21 04:11:07.446637
-hist_energy.csv,2026-12-21 04:11:07.446828
-hist_agriculture.csv,2026-12-21 04:11:07.446952
-futures_curves_check,2026-12-21 04:11:27.489317
-cross_asset_snapshot.csv,2026-12-21 04:11:01.845729
+hist_metals.csv,2026-12-22 05:42:31.801139
+hist_energy.csv,2026-12-22 05:42:31.801421
+hist_agriculture.csv,2026-12-22 05:42:31.801484
+futures_curves_check,2026-12-22 05:42:49.278532
+cross_asset_snapshot.csv,2026-12-22 05:42:27.819488
